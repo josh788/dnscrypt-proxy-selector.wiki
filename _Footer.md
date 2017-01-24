@@ -1,3 +1,3 @@
 
 ***
-`&copy;`2017
+Created For Dnscrypt-proxy-selector
